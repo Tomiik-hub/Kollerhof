@@ -1,0 +1,13 @@
+# Citlivé údaje – NIKDY neverzovat
+.env
+
+# Logy a runtime data
+/logs/*.log
+
+# Závislosti (instalují se přes Composer)
+/vendor/
+
+# Systémové soubory
+.DS_Store
+Thumbs.db
+*.bak

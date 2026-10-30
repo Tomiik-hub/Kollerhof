@@ -1,0 +1,64 @@
+/* Events: real hotel photographs, warm bronze and limestone. */
+.page-akce #main {
+    --color-bg-main: #ECE7DD;
+    --color-bg-soft: #E3DED4;
+    --color-bg-card: #F5F1E9;
+    --color-text-main: #292D29;
+    --color-text-muted: #656A62;
+    --color-border: #454F382D;
+    --color-border-gold: #8E745338;
+    --color-gold: #94734B;
+    --color-gold-dark: #786044;
+    background: var(--color-bg-main);
+    color: var(--color-text-main);
+}
+.page-akce .gathering-arrival__copy { background: #6D5545; color: #FBF4E8; }
+.page-akce .gathering-arrival__copy::before { border-color: #F1DBC025; }
+.page-akce .gathering-arrival__copy h1 { color: #FBF4E8; }
+.page-akce .gathering-arrival__copy > p:not(.hospitality-label) { color: #EEE1D4; }
+.page-akce .gathering-arrival__copy .hospitality-label,
+.page-akce .gathering-arrival__location { color: #F0D9BC; }
+.page-akce .gathering-arrival__copy .kh-button--light { background: #F2EBDD; color: #493C30; border-color: #F2EBDD; }
+.page-akce .gathering-arrival__copy .kh-button--light:hover { background: #FFF8EA; }
+.events-slides { isolation: isolate; background: #57473A; }
+.gathering-arrival__image.events-slides > img { object-position: center 59%; }
+.gathering-arrival__image.events-slides > img:nth-child(2) { object-position: 42% center; }
+.gathering-arrival__image.events-slides > img:nth-child(3) { object-position: 56% center; }
+.gathering-arrival__image.events-slides > img:nth-child(4) { object-position: 52% center; }
+.gathering-arrival__image.events-slides figcaption {
+    padding: 100px 185px 29px 32px;
+    font-size: clamp(29px, 2.8vw, 45px);
+    color: #FFF8EC;
+    background: linear-gradient(transparent, #27241EBA);
+}
+.events-slides__navigation { position: absolute; right: 24px; bottom: 27px; z-index: 3; display: flex; align-items: center; gap: 7px; color: #FFF8EC; }
+.events-slides__count { font-size: 10px; letter-spacing: .08em; font-variant-numeric: tabular-nums; margin-right: 9px; white-space: nowrap; }
+.events-slides__navigation button { display: grid; place-items: center; width: 42px; height: 42px; border: 1px solid #FFF8EC65; border-radius: 0; background: #2E281F24; color: inherit; cursor: pointer; transition: background .2s, border-color .2s; }
+.events-slides__navigation .icon { width: 18px; height: 18px; }
+.events-slides__navigation button:hover { background: #FFF8EC28; border-color: #FFF8EC; }
+.events-slides__navigation button:focus-visible { outline: 2px solid #FFF8EC; outline-offset: 4px; }
+.page-akce .gathering-occasions__image img { border-radius: 0; }
+.page-akce .gathering-meeting { background: #E2D9CB; border-color: #846F4C40; }
+.page-akce .gathering-meeting__day li { border-color: #A88D66; }
+.page-akce .gathering-stay { background: #343B36; }
+.page-akce .gathering-stay__copy .hospitality-label,
+.page-akce .gathering-stay__note .hospitality-label,
+.page-akce .gathering-stay__note .kh-link { color: #D8C4A3; }
+.page-akce .gathering-stay__photo { border-radius: 0; }
+.page-akce .gathering-stay .kh-button { background: #E7DBCA; color: #303B33; border-color: #E7DBCA; }
+.page-akce .gathering-stay .kh-button:hover { background: #FBF4E7; }
+@media (max-width: 1100px) {
+    .gathering-arrival__image.events-slides figcaption { padding: 100px 25px 89px; font-size: 36px; }
+    .events-slides__navigation { left: 25px; right: auto; bottom: 24px; }
+}
+@media (max-width: 760px) {
+    .gathering-arrival__image.events-slides { min-height: 420px; }
+    .gathering-arrival__image.events-slides > img:first-child { object-position: center 58%; }
+    .gathering-arrival__image.events-slides figcaption { font-size: 34px; padding: 100px 23px 84px; }
+    .events-slides__navigation { left: 23px; bottom: 23px; }
+    .events-slides__navigation button { width: 44px; height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .gathering-arrival__image.events-slides > img { transition: none; transform: none; }
+    .events-slides__navigation button { transition: none; }
+}

@@ -1,0 +1,3 @@
+# Zákaz přímého webového přístupu k PHP includům.
+# Tyto soubory se připojují z index.php / rezervace.php / revir.php.
+Require all denied

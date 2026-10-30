@@ -1,0 +1,1018 @@
+{
+  "checkedAt": "2026-09-29",
+  "originName": "Hotel Kollerhof, Hamry 29",
+  "engine": "OSRM driving table / OpenStreetMap",
+  "tableRequestUrl": "https://router.project-osrm.org/table/v1/driving/13.1598564,49.2296561;13.2206449,49.1733086;13.387678,49.1050501;13.3294014,49.1455008;13.5742612,49.0417213;13.6545658,48.9955392;13.2356984,49.1638906;13.2258392,49.1728728;13.2146199,49.2088331;13.4987313,49.0253629;13.5792699,49.0192277;13.95249,48.7893877;13.2546552,49.1425615;13.1419183,49.1207768;13.5782062,49.0300904;13.4869168,49.0761605;13.0468078,49.1933499;13.4878687,48.8918278;13.2357058,49.0603538;13.2042646,49.1196801;13.2935954,49.3951183;13.234441,49.0152453;13.1434627,49.2936403;13.3967383,49.2653255;13.6182686,49.2791648;13.2853181,49.4787385;13.2291928,49.3336248;13.5204076,49.2313907;12.929748,49.4403546;13.2031944,49.1222843;13.1583203,49.0983046;13.2307617,49.0130274;13.0514572,49.1964146;12.8616128,49.174509;12.6424252,49.169737;12.797789,49.0116496;12.7810089,49.0114335;12.9094304,48.8195835;13.0886279,49.1711906;12.9947993,49.1299663;12.8485802,49.3046308;12.9556697,49.2446759;12.6370115,48.5272203;13.2661327,48.6961721;13.0328256,49.395838;13.2657183,49.4022345;13.5162939,49.2297018;12.9167256,49.4366607;13.5182295,49.2275647;13.2369078,49.1363577;13.2973521,49.3933396;13.5560577,49.1434723;13.1599764,49.2301703;13.2078683,49.1212873;12.7033001,49.3837737;13.1008364,49.0720959;13.5825602,49.1651413;13.1179453,49.0612551;13.2244373,49.024672;13.2214996,49.1652083;13.2307772,49.1384053;13.4805067,49.0870455;13.5112923,49.0574764?sources=0&annotations=distance,duration",
+  "points": {
+    "origin": {
+      "coordinates": [
+        13.1598564,
+        49.2296561
+      ],
+      "query": "Hotel Kollerhof Hamry",
+      "name": "Hotel Kollerhof",
+      "source": "https://photon.komoot.io/api/?q=Hotel+Kollerhof+Hamry&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 0.0,
+      "driveKm": 0,
+      "snapDistance": 9.820119554,
+      "snapped": [
+        13.159942,
+        49.229724
+      ]
+    },
+    "spicak-sedlo": {
+      "coordinates": [
+        13.2206449,
+        49.1733086
+      ],
+      "query": "Špičácké sedlo",
+      "name": "Špičácké sedlo",
+      "source": "https://photon.komoot.io/api/?q=%C5%A0pi%C4%8D%C3%A1ck%C3%A9+sedlo&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 10.593,
+      "driveKm": 15,
+      "snapDistance": 53.71254185,
+      "snapped": [
+        13.22011,
+        49.173641
+      ]
+    },
+    "prasily": {
+      "coordinates": [
+        13.387678,
+        49.1050501
+      ],
+      "query": "Prášily",
+      "name": "Prášily",
+      "source": "https://photon.komoot.io/api/?q=Pr%C3%A1%C5%A1ily&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 34.307,
+      "driveKm": 35,
+      "snapDistance": 130.8025395,
+      "snapped": [
+        13.385919,
+        49.104825
+      ]
+    },
+    "nova-hurka": {
+      "coordinates": [
+        13.3294014,
+        49.1455008
+      ],
+      "query": "Nová Hůrka",
+      "name": "Nová Hůrka",
+      "source": "https://photon.komoot.io/api/?q=Nov%C3%A1+H%C5%AFrka&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 23.656,
+      "driveKm": 25,
+      "snapDistance": 33.2681323,
+      "snapped": [
+        13.329387,
+        49.1458
+      ]
+    },
+    "jezerni-slat": {
+      "coordinates": [
+        13.5742612,
+        49.0417213
+      ],
+      "query": "Jezerní slať",
+      "name": "Jezerní slať",
+      "source": "https://photon.komoot.io/api/?q=Jezern%C3%AD+sla%C5%A5&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 63.518,
+      "driveKm": 65,
+      "snapDistance": 340.4459259,
+      "snapped": [
+        13.57884,
+        49.04117
+      ]
+    },
+    "chalupska-slat": {
+      "coordinates": [
+        13.6545658,
+        48.9955392
+      ],
+      "query": "Svinná Lada",
+      "name": "Svinná Lada",
+      "source": "https://photon.komoot.io/api/?q=Svinn%C3%A1+Lada&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 72.9,
+      "driveKm": 75,
+      "snapDistance": 0.3643423758,
+      "snapped": [
+        13.654568,
+        48.995542
+      ]
+    },
+    "hofmanky": {
+      "coordinates": [
+        13.2356984,
+        49.1638906
+      ],
+      "query": "Hofmanky Špičák",
+      "name": "Špičák - Hofmanky",
+      "source": "https://photon.komoot.io/api/?q=Hofmanky+%C5%A0pi%C4%8D%C3%A1k&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 11.666,
+      "driveKm": 15,
+      "snapDistance": 223.5454421,
+      "snapped": [
+        13.238677,
+        49.163416
+      ]
+    },
+    "spicak": {
+      "coordinates": [
+        13.2258392,
+        49.1728728
+      ],
+      "query": "Špičák Železná Ruda",
+      "name": "Železná Ruda, Špičák",
+      "source": "https://photon.komoot.io/api/?q=%C5%A0pi%C4%8D%C3%A1k+%C5%BDelezn%C3%A1+Ruda&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 10.038,
+      "driveKm": 15,
+      "snapDistance": 4.447504115,
+      "snapped": [
+        13.225797,
+        49.172902
+      ]
+    },
+    "hojsova-straz": {
+      "coordinates": [
+        13.2146199,
+        49.2088331
+      ],
+      "query": "Hojsova Stráž",
+      "name": "Hojsova Stráž",
+      "source": "https://photon.komoot.io/api/?q=Hojsova+Str%C3%A1%C5%BE&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 9.684,
+      "driveKm": 10,
+      "snapDistance": 30.05968301,
+      "snapped": [
+        13.214639,
+        49.208563
+      ]
+    },
+    "modrava": {
+      "coordinates": [
+        13.4987313,
+        49.0253629
+      ],
+      "query": "Modrava",
+      "name": "Modrava",
+      "source": "https://photon.komoot.io/api/?q=Modrava&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 53.494,
+      "driveKm": 55,
+      "snapDistance": 15.65540208,
+      "snapped": [
+        13.498518,
+        49.025349
+      ]
+    },
+    "kvilda": {
+      "coordinates": [
+        13.5792699,
+        49.0192277
+      ],
+      "query": "Kvilda",
+      "name": "Kvilda",
+      "source": "https://photon.komoot.io/api/?q=Kvilda&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 66.14,
+      "driveKm": 70,
+      "snapDistance": 9.414755879,
+      "snapped": [
+        13.579302,
+        49.019146
+      ]
+    },
+    "plesne-jezero": {
+      "coordinates": [
+        13.95249,
+        48.7893877
+      ],
+      "query": "Nová Pec",
+      "name": "Nová Pec",
+      "source": "https://photon.komoot.io/api/?q=Nov%C3%A1+Pec&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 116.226,
+      "driveKm": 120,
+      "snapDistance": 32.92860611,
+      "snapped": [
+        13.952502,
+        48.789684
+      ]
+    },
+    "zelezna-ruda": {
+      "coordinates": [
+        13.2546552,
+        49.1425615
+      ],
+      "query": "Železná Ruda",
+      "name": "Železná Ruda",
+      "source": "https://photon.komoot.io/api/?q=%C5%BDelezn%C3%A1+Ruda&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 17.759,
+      "driveKm": 20,
+      "snapDistance": 13.49318257,
+      "snapped": [
+        13.254577,
+        49.142672
+      ]
+    },
+    "arber": {
+      "coordinates": [
+        13.1419183,
+        49.1207768
+      ],
+      "query": "Großer Arber Talstation",
+      "name": "Talstation Großer Arber",
+      "source": "https://photon.komoot.io/api/?q=Gro%C3%9Fer+Arber+Talstation&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 25.628,
+      "driveKm": 30,
+      "snapDistance": 32.58579092,
+      "snapped": [
+        13.141543,
+        49.120618
+      ]
+    },
+    "nc-kvilda": {
+      "coordinates": [
+        13.5782062,
+        49.0300904
+      ],
+      "query": "Návštěvnické centrum Kvilda",
+      "name": "Návštěvnické centrum Kvilda",
+      "source": "https://photon.komoot.io/api/?q=N%C3%A1v%C5%A1t%C4%9Bvnick%C3%A9+centrum+Kvilda&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 64.847,
+      "driveKm": 65,
+      "snapDistance": 0.3674927087,
+      "snapped": [
+        13.578202,
+        49.030088
+      ]
+    },
+    "nc-srni": {
+      "coordinates": [
+        13.4869168,
+        49.0761605
+      ],
+      "query": "Návštěvnické centrum Srní",
+      "name": "Návštěvnické centrum Srní",
+      "source": "https://photon.komoot.io/api/?q=N%C3%A1v%C5%A1t%C4%9Bvnick%C3%A9+centrum+Srn%C3%AD&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 45.614,
+      "driveKm": 50,
+      "snapDistance": 4.458161071,
+      "snapped": [
+        13.486856,
+        49.076162
+      ]
+    },
+    "osserbad-lam": {
+      "coordinates": [
+        13.0468078,
+        49.1933499
+      ],
+      "query": "Osserbad Lam",
+      "name": "Osserbad Lam",
+      "source": "https://photon.komoot.io/api/?q=Osserbad+Lam&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 30.4,
+      "driveKm": 35,
+      "snapDistance": 27.24965511,
+      "snapped": [
+        13.046803,
+        49.193595
+      ]
+    },
+    "baumwipfelpfad": {
+      "coordinates": [
+        13.4878687,
+        48.8918278
+      ],
+      "query": "Baumwipfelpfad Neuschönau",
+      "name": "Baumwipfelpfad",
+      "source": "https://photon.komoot.io/api/?q=Baumwipfelpfad+Neusch%C3%B6nau&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 63.816,
+      "driveKm": 65,
+      "snapDistance": 17.1745138,
+      "snapped": [
+        13.488,
+        48.891956
+      ]
+    },
+    "haus-zur-wildnis": {
+      "coordinates": [
+        13.2357058,
+        49.0603538
+      ],
+      "query": "Haus zur Wildnis Ludwigsthal",
+      "name": "Haus zur Wildnis-Ludwigsthal",
+      "source": "https://photon.komoot.io/api/?q=Haus+zur+Wildnis+Ludwigsthal&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 26.08,
+      "driveKm": 30,
+      "snapDistance": 7.100948403,
+      "snapped": [
+        13.235803,
+        49.06035
+      ]
+    },
+    "localbahnmuseum": {
+      "coordinates": [
+        13.2042646,
+        49.1196801
+      ],
+      "query": "Localbahnmuseum Bayerisch Eisenstein",
+      "name": "Localbahnmuseum Bayerisch Eisenstein",
+      "source": "https://photon.komoot.io/api/?q=Localbahnmuseum+Bayerisch+Eisenstein&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 17.545,
+      "driveKm": 20,
+      "snapDistance": 34.53404681,
+      "snapped": [
+        13.203995,
+        49.119935
+      ]
+    },
+    "klatovy": {
+      "coordinates": [
+        13.2935954,
+        49.3951183
+      ],
+      "query": "Klatovy",
+      "name": "Klatovy",
+      "source": "https://photon.komoot.io/api/?q=Klatovy&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 28.149,
+      "driveKm": 30,
+      "snapDistance": 26.88029558,
+      "snapped": [
+        13.293964,
+        49.395099
+      ]
+    },
+    "waldmuseum-zwiesel": {
+      "coordinates": [
+        13.234441,
+        49.0152453
+      ],
+      "query": "Waldmuseum Zwiesel",
+      "name": "Waldmuseum",
+      "source": "https://photon.komoot.io/api/?q=Waldmuseum+Zwiesel&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 31.941,
+      "driveKm": 35,
+      "snapDistance": 17.67782706,
+      "snapped": [
+        13.234521,
+        49.015095
+      ]
+    },
+    "nyrsko": {
+      "coordinates": [
+        13.1434627,
+        49.2936403
+      ],
+      "query": "Nýrsko",
+      "name": "Nýrsko",
+      "source": "https://photon.komoot.io/api/?q=N%C3%BDrsko&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 11.765,
+      "driveKm": 15,
+      "snapDistance": 5.133848937,
+      "snapped": [
+        13.143417,
+        49.293605
+      ]
+    },
+    "velhartice": {
+      "coordinates": [
+        13.3967383,
+        49.2653255
+      ],
+      "query": "Hrad Velhartice",
+      "name": "Velhartice - hrad",
+      "source": "https://photon.komoot.io/api/?q=Hrad+Velhartice&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 34.178,
+      "driveKm": 35,
+      "snapDistance": 8.805254788,
+      "snapped": [
+        13.396746,
+        49.265405
+      ]
+    },
+    "rabi": {
+      "coordinates": [
+        13.6182686,
+        49.2791648
+      ],
+      "query": "Hrad Rabí",
+      "name": "hrad Rabí",
+      "source": "https://photon.komoot.io/api/?q=Hrad+Rab%C3%AD&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 57.959,
+      "driveKm": 60,
+      "snapDistance": 116.6892,
+      "snapped": [
+        13.619778,
+        49.27952
+      ]
+    },
+    "svihov": {
+      "coordinates": [
+        13.2853181,
+        49.4787385
+      ],
+      "query": "Hrad Švihov",
+      "name": "Vodní hrad Švihov",
+      "source": "https://photon.komoot.io/api/?q=Hrad+%C5%A0vihov&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 37.886,
+      "driveKm": 40,
+      "snapDistance": 126.1372711,
+      "snapped": [
+        13.285008,
+        49.479855
+      ]
+    },
+    "klenova": {
+      "coordinates": [
+        13.2291928,
+        49.3336248
+      ],
+      "query": "Hrad Klenová",
+      "name": "Klenová - hrad",
+      "source": "https://photon.komoot.io/api/?q=Hrad+Klenov%C3%A1&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 20.275,
+      "driveKm": 25,
+      "snapDistance": 2.907200908,
+      "snapped": [
+        13.229164,
+        49.333607
+      ]
+    },
+    "susice": {
+      "coordinates": [
+        13.5204076,
+        49.2313907
+      ],
+      "query": "Sušice",
+      "name": "Sušice",
+      "source": "https://photon.komoot.io/api/?q=Su%C5%A1ice&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 47.656,
+      "driveKm": 50,
+      "snapDistance": 7.323601873,
+      "snapped": [
+        13.520499,
+        49.231363
+      ]
+    },
+    "domazlice": {
+      "coordinates": [
+        12.929748,
+        49.4403546
+      ],
+      "query": "Domažlice",
+      "name": "Domažlice",
+      "source": "https://photon.komoot.io/api/?q=Doma%C5%BElice&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 37.572,
+      "driveKm": 40,
+      "snapDistance": 3.78092776,
+      "snapped": [
+        12.929697,
+        49.440348
+      ]
+    },
+    "bay-eisenstein": {
+      "coordinates": [
+        13.2031944,
+        49.1222843
+      ],
+      "query": "Bayerisch Eisenstein",
+      "name": "Bayerisch Eisenstein",
+      "source": "https://photon.komoot.io/api/?q=Bayerisch+Eisenstein&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 17.16,
+      "driveKm": 20,
+      "snapDistance": 2.659977555,
+      "snapped": [
+        13.203204,
+        49.122261
+      ]
+    },
+    "arbersee": {
+      "coordinates": [
+        13.1583203,
+        49.0983046
+      ],
+      "query": "Großer Arbersee",
+      "name": "Naturschutzgebiet Großer Arbersee",
+      "source": "https://photon.komoot.io/api/?q=Gro%C3%9Fer+Arbersee&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 27.982,
+      "driveKm": 30,
+      "snapDistance": 66.31920814,
+      "snapped": [
+        13.158685,
+        49.098851
+      ]
+    },
+    "zwiesel": {
+      "coordinates": [
+        13.2307617,
+        49.0130274
+      ],
+      "query": "Zwiesel",
+      "name": "Zwiesel",
+      "source": "https://photon.komoot.io/api/?q=Zwiesel&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 32.219,
+      "driveKm": 35,
+      "snapDistance": 32.97736152,
+      "snapped": [
+        13.231037,
+        49.012792
+      ]
+    },
+    "lam": {
+      "coordinates": [
+        13.0514572,
+        49.1964146
+      ],
+      "query": "Lam",
+      "name": "Lam",
+      "source": "https://photon.komoot.io/api/?q=Lam&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 30.0,
+      "driveKm": 30,
+      "snapDistance": 10.56810775,
+      "snapped": [
+        13.051546,
+        49.19649
+      ]
+    },
+    "aquacur": {
+      "coordinates": [
+        12.8616128,
+        49.174509
+      ],
+      "query": "AQACUR Bad Kötzting",
+      "name": "Aqacur Badewelt",
+      "source": "https://photon.komoot.io/api/?q=AQACUR+Bad+K%C3%B6tzting&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 45.535,
+      "driveKm": 50,
+      "snapDistance": 83.93852533,
+      "snapped": [
+        12.861484,
+        49.175259
+      ]
+    },
+    "churpfalzpark": {
+      "coordinates": [
+        12.6424252,
+        49.169737
+      ],
+      "query": "Churpfalzpark Loifling",
+      "name": "Churpfalzpark Loifling",
+      "source": "https://photon.komoot.io/api/?q=Churpfalzpark+Loifling&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 63.585,
+      "driveKm": 65,
+      "snapDistance": 16.44354841,
+      "snapped": [
+        12.6422,
+        49.169747
+      ]
+    },
+    "rodel-englm ar": {
+      "coordinates": [
+        12.797789,
+        49.0116496
+      ],
+      "query": "Rodelbahn Sankt Englmar",
+      "name": "Rodel- und Freizeitparadies St. Englmar",
+      "source": "https://photon.komoot.io/api/?q=Rodelbahn+Sankt+Englmar&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 71.495,
+      "driveKm": 75,
+      "snapDistance": 36.99464877,
+      "snapped": [
+        12.797662,
+        49.011972
+      ]
+    },
+    "waldwipfelweg": {
+      "coordinates": [
+        12.7810089,
+        49.0114335
+      ],
+      "query": "Waldwipfelweg Maibrunn",
+      "name": "WaldWipfelWeg",
+      "source": "https://photon.komoot.io/api/?q=Waldwipfelweg+Maibrunn&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 73.083,
+      "driveKm": 75,
+      "snapDistance": 63.97583375,
+      "snapped": [
+        12.781883,
+        49.011458
+      ]
+    },
+    "elypso": {
+      "coordinates": [
+        12.9094304,
+        48.8195835
+      ],
+      "query": "Elypso Deggendorf",
+      "name": "elypso",
+      "source": "https://photon.komoot.io/api/?q=Elypso+Deggendorf&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 75.121,
+      "driveKm": 80,
+      "snapDistance": 112.5559107,
+      "snapped": [
+        12.91096,
+        48.819646
+      ]
+    },
+    "zoo-lohberg": {
+      "coordinates": [
+        13.0886279,
+        49.1711906
+      ],
+      "query": "Bayerwald Tierpark Lohberg",
+      "name": "Bayerwald-Tierpark Lohberg",
+      "source": "https://photon.komoot.io/api/?q=Bayerwald+Tierpark+Lohberg&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 34.884,
+      "driveKm": 35,
+      "snapDistance": 42.01056404,
+      "snapped": [
+        13.088946,
+        49.171506
+      ]
+    },
+    "glasdorf": {
+      "coordinates": [
+        12.9947993,
+        49.1299663
+      ],
+      "query": "Glasdorf Weinfurtner Arnbruck",
+      "name": "Das Glasdorf Weinfurtner, Haus \"Tradition\"",
+      "source": "https://photon.komoot.io/api/?q=Glasdorf+Weinfurtner+Arnbruck&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 44.407,
+      "driveKm": 45,
+      "snapDistance": 18.49319874,
+      "snapped": [
+        12.995052,
+        49.129957
+      ]
+    },
+    "further-drache": {
+      "coordinates": [
+        12.8485802,
+        49.3046308
+      ],
+      "query": "Drachenhöhle Furth im Wald",
+      "name": "Drachenhöhle",
+      "source": "https://photon.komoot.io/api/?q=Drachenh%C3%B6hle+Furth+im+Wald&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 38.799,
+      "driveKm": 40,
+      "snapDistance": 24.04716928,
+      "snapped": [
+        12.848842,
+        49.304763
+      ]
+    },
+    "hohenbogen": {
+      "coordinates": [
+        12.9556697,
+        49.2446759
+      ],
+      "query": "Hohenbogen Freizeitzentrum",
+      "name": "Wohnmobil-Stellplatz Sport & Freizeitzentrum Hohenbogen",
+      "source": "https://photon.komoot.io/api/?q=Hohenbogen+Freizeitzentrum&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 30.515,
+      "driveKm": 35,
+      "snapDistance": 26.01088456,
+      "snapped": [
+        12.95542,
+        49.244843
+      ]
+    },
+    "bayern-park": {
+      "coordinates": [
+        12.6370115,
+        48.5272203
+      ],
+      "query": "Bayern Park Reisbach",
+      "name": "Bayern-Park",
+      "source": "https://photon.komoot.io/api/?q=Bayern+Park+Reisbach&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 123.414,
+      "driveKm": 125,
+      "snapDistance": 102.5396209,
+      "snapped": [
+        12.637126,
+        48.528139
+      ]
+    },
+    "pullman-city": {
+      "coordinates": [
+        13.2661327,
+        48.6961721
+      ],
+      "query": "Pullman City Eging",
+      "name": "Pullman City",
+      "source": "https://photon.komoot.io/api/?q=Pullman+City+Eging&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 96.391,
+      "driveKm": 100,
+      "snapDistance": 114.2357753,
+      "snapped": [
+        13.266447,
+        48.697178
+      ]
+    },
+    "aquapark-kdyne": {
+      "coordinates": [
+        13.0328256,
+        49.395838
+      ],
+      "query": "Centrum vodní zábavy Kdyně",
+      "name": "Centrum vodní zábavy",
+      "source": "https://photon.komoot.io/api/?q=Centrum+vodn%C3%AD+z%C3%A1bavy+Kdyn%C4%9B&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 28.438,
+      "driveKm": 30,
+      "snapDistance": 23.34951636,
+      "snapped": [
+        13.032557,
+        49.395953
+      ]
+    },
+    "bazen-klatovy": {
+      "coordinates": [
+        13.2657183,
+        49.4022345
+      ],
+      "query": "Krytý bazén Klatovy",
+      "name": "Krytý plavecký areál Klatovy",
+      "source": "https://photon.komoot.io/api/?q=Kryt%C3%BD+baz%C3%A9n+Klatovy&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 30.064,
+      "driveKm": 35,
+      "snapDistance": 33.80864053,
+      "snapped": [
+        13.266184,
+        49.402238
+      ]
+    },
+    "bazen-susice": {
+      "coordinates": [
+        13.5162939,
+        49.2297018
+      ],
+      "query": "Sportoviště Sušice Volšovská",
+      "name": "Volšovská",
+      "source": "https://photon.komoot.io/api/?q=Sportovi%C5%A1t%C4%9B+Su%C5%A1ice+Vol%C5%A1ovsk%C3%A1&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 47.139,
+      "driveKm": 50,
+      "snapDistance": 0,
+      "snapped": [
+        13.516294,
+        49.229702
+      ]
+    },
+    "aquacentrum-domazlice": {
+      "coordinates": [
+        12.9167256,
+        49.4366607
+      ],
+      "query": "Aquacentrum Domažlice",
+      "name": "Aquacentrum Domažlice",
+      "source": "https://photon.komoot.io/api/?q=Aquacentrum+Doma%C5%BElice&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 38.916,
+      "driveKm": 40,
+      "snapDistance": 34.53924577,
+      "snapped": [
+        12.916592,
+        49.436959
+      ]
+    },
+    "offpark-susice": {
+      "coordinates": [
+        13.5182295,
+        49.2275647
+      ],
+      "query": "Offpark Sušice",
+      "name": "Offpark - Lanový park Sušice",
+      "source": "https://photon.komoot.io/api/?q=Offpark+Su%C5%A1ice&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 47.948,
+      "driveKm": 50,
+      "snapDistance": 123.8549924,
+      "snapped": [
+        13.519688,
+        49.226992
+      ]
+    },
+    "muzeum-zelezna-ruda": {
+      "coordinates": [
+        13.2369078,
+        49.1363577
+      ],
+      "query": "Environmentální centrum Železná Ruda",
+      "name": "Železná Ruda centrum",
+      "source": "https://photon.komoot.io/api/?q=Environment%C3%A1ln%C3%AD+centrum+%C5%BDelezn%C3%A1+Ruda&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 15.013,
+      "driveKm": 20,
+      "snapDistance": 32.35074368,
+      "snapped": [
+        13.236651,
+        49.136121
+      ]
+    },
+    "pavilon-skla": {
+      "coordinates": [
+        13.2973521,
+        49.3933396
+      ],
+      "query": "Pavilon skla Klatovy",
+      "name": "PASK",
+      "source": "https://photon.komoot.io/api/?q=Pavilon+skla+Klatovy&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 28.112,
+      "driveKm": 30,
+      "snapDistance": 46.94602516,
+      "snapped": [
+        13.29673,
+        49.393225
+      ]
+    },
+    "sumavske-ho stice": {
+      "coordinates": [
+        13.5560577,
+        49.1434723
+      ],
+      "query": "Kašperské Hory",
+      "name": "Kašperské Hory",
+      "source": "https://photon.komoot.io/api/?q=Ka%C5%A1persk%C3%A9+Hory&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 49.631,
+      "driveKm": 50,
+      "snapDistance": 3.578165625,
+      "snapped": [
+        13.556107,
+        49.143471
+      ]
+    },
+    "velky-ostry-hamry": {
+      "coordinates": [
+        13.1599764,
+        49.2301703
+      ],
+      "query": "Hamry Kollerův kostel",
+      "name": "Kollerův Kostel",
+      "source": "https://photon.komoot.io/api/?q=Hamry+Koller%C5%AFv+kostel&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 0.129,
+      "driveKm": 5,
+      "snapDistance": 16.33505192,
+      "snapped": [
+        13.16018,
+        49.230231
+      ]
+    },
+    "naturpark-welten": {
+      "coordinates": [
+        13.2078683,
+        49.1212873
+      ],
+      "query": "Bayerisch Eisenstein Bahnhof",
+      "name": "Bayerisch Eisenstein, Bahnhof",
+      "source": "https://photon.komoot.io/api/?q=Bayerisch+Eisenstein+Bahnhof&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 17.887,
+      "driveKm": 20,
+      "snapDistance": 0,
+      "snapped": [
+        13.207868,
+        49.121287
+      ]
+    },
+    "wutzschleife": {
+      "coordinates": [
+        12.7033001,
+        49.3837737
+      ],
+      "query": "Waldmünchen AquaFit",
+      "name": "Erlebnisbad AquaFit Waldmünchen",
+      "source": "https://photon.komoot.io/api/?q=Waldm%C3%BCnchen+AquaFit&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 60.411,
+      "driveKm": 65,
+      "snapDistance": 86.61962238,
+      "snapped": [
+        12.702141,
+        49.38359
+      ]
+    },
+    "bodenmais-bad": {
+      "coordinates": [
+        13.1008364,
+        49.0720959
+      ],
+      "query": "Silberbergbad Bodenmais",
+      "name": "Silberberg-Hallenbad",
+      "source": "https://photon.komoot.io/api/?q=Silberbergbad+Bodenmais&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 38.786,
+      "driveKm": 40,
+      "snapDistance": 30.10618473,
+      "snapped": [
+        13.101183,
+        49.07195
+      ]
+    },
+    "kasperk-parking": {
+      "coordinates": [
+        13.5825602,
+        49.1651413
+      ],
+      "query": "České Domky Kašperské Hory",
+      "name": "Kašperské Hory, České Domky, hrad Kašperk",
+      "source": "https://photon.komoot.io/api/?q=%C4%8Cesk%C3%A9+Domky+Ka%C5%A1persk%C3%A9+Hory&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 53.797,
+      "driveKm": 55,
+      "snapDistance": 2.811390182,
+      "snapped": [
+        13.582544,
+        49.165164
+      ]
+    },
+    "silberberg-base": {
+      "coordinates": [
+        13.1179453,
+        49.0612551
+      ],
+      "query": "Silberberg Talstation Bodenmais",
+      "name": "Silberberg Talstation",
+      "source": "https://photon.komoot.io/api/?q=Silberberg+Talstation+Bodenmais&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 36.544,
+      "driveKm": 40,
+      "snapDistance": 7.618752938,
+      "snapped": [
+        13.118049,
+        49.06126
+      ]
+    },
+    "zwiesel-pool": {
+      "coordinates": [
+        13.2244373,
+        49.024672
+      ],
+      "query": "Zwieseler Erholungsbad",
+      "name": "Zwieseler Erholungsbad",
+      "source": "https://photon.komoot.io/api/?q=Zwieseler+Erholungsbad&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 31.71,
+      "driveKm": 35,
+      "snapDistance": 26.47229214,
+      "snapped": [
+        13.224705,
+        49.024832
+      ]
+    },
+    "spicak-base": {
+      "coordinates": [
+        13.2214996,
+        49.1652083
+      ],
+      "query": "Špičák lanovka",
+      "name": "Lanovka Špičák - dolní stanice",
+      "source": "https://photon.komoot.io/api/?q=%C5%A0pi%C4%8D%C3%A1k+lanovka&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 12.526,
+      "driveKm": 15,
+      "snapDistance": 16.45947691,
+      "snapped": [
+        13.221665,
+        49.165107
+      ]
+    },
+    "zelezna-center": {
+      "coordinates": [
+        13.2307772,
+        49.1384053
+      ],
+      "query": "Informační turistické centrum Železná Ruda",
+      "name": "Informační turistické centrum Železná Ruda",
+      "source": "https://photon.komoot.io/api/?q=Informa%C4%8Dn%C3%AD+turistick%C3%A9+centrum+%C5%BDelezn%C3%A1+Ruda&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 14.316,
+      "driveKm": 15,
+      "snapDistance": 7.535286102,
+      "snapped": [
+        13.230868,
+        49.138437
+      ]
+    },
+    "srni-center": {
+      "coordinates": [
+        13.4805067,
+        49.0870455
+      ],
+      "query": "Srní",
+      "name": "Srní",
+      "source": "https://photon.komoot.io/api/?q=Srn%C3%AD&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 44.158,
+      "driveKm": 45,
+      "snapDistance": 9.801574329,
+      "snapped": [
+        13.480376,
+        49.087065
+      ]
+    },
+    "antygl": {
+      "coordinates": [
+        13.5112923,
+        49.0574764
+      ],
+      "query": "Antýgl",
+      "name": "Antýgl",
+      "source": "https://photon.komoot.io/api/?q=Ant%C3%BDgl&limit=3&lat=49.22965&lon=13.15985&zoom=10",
+      "distanceKm": 49.467,
+      "driveKm": 50,
+      "snapDistance": 5.50829373,
+      "snapped": [
+        13.511281,
+        49.057525
+      ]
+    }
+  },
+  "displayRounding": "ceil(distanceKm / 5) * 5",
+  "maximumIncludedRawKm": 96.391
+}

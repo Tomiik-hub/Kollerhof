@@ -1,0 +1,149 @@
+/* ============================================================================
+   forest.css – filmová atmosférická scéna lesa (signature prvek)
+   ----------------------------------------------------------------------------
+   Pozadím je reálné video lesa (assets/video/forest.mp4), oříznuté přes
+   object-fit: cover, jemně ztmavené a překryté tmavě zeleným scrimem + jemným
+   grainem kvůli prémiovému filmovému dojmu a perfektní čitelnosti textu.
+   Pod videem leží fallback obrázek (assets/img/les-fallback.jpg = i poster).
+
+   Používá se na třech místech:
+     - #intro      : úvodní opona před landing page (jen index, jednou za session)
+     - #deer-gate  : přechod při kliknutí na „Revír" v menu (jen poster/fallback)
+     - .page-hero--forest : hero stránky revir.php (video pokračuje za textem)
+
+   Bez JS / při prefers-reduced-motion / na malém mobilu zůstává klidný fallback
+   obrázek + scrim (žádný skrytý obsah nečeká na video; viz forest.js).
+   ========================================================================== */
+
+.forest {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    z-index: 0;
+    pointer-events: none;
+    background: var(--color-green-deep);
+}
+
+/* Reálné video lesa – přes celou scénu, jemně ztmavené a filmově laděné. */
+.forest__video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.55) contrast(1.08) saturate(0.82);
+    transform: scale(1.03);
+    will-change: transform;
+}
+/* forest.js vypne video (mobil / úspora dat / reduced-motion) – zůstane fallback. */
+.forest__video--off { display: none; }
+
+/* Fallback obrázek (i poster videa) – pod videem; ukáže se, když video chybí. */
+.forest__fallback {
+    position: absolute;
+    inset: 0;
+    background: url("../img/les-fallback.jpg") center / cover no-repeat;
+    filter: brightness(0.55) contrast(1.05) saturate(0.82);
+    transform: scale(1.03);
+    z-index: -1;
+}
+
+/* Filmový tmavě zelený scrim kvůli čitelnosti textu nad scénou. */
+.forest__scrim {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(115% 90% at 50% 35%, rgba(36,88,63,0.10), rgba(16,41,31,0.78) 72%),
+        linear-gradient(180deg, rgba(7,20,14,0.62), rgba(16,41,31,0.35) 42%, rgba(7,20,14,0.92));
+}
+
+/* Velmi jemná lesní mlha + filmová textura (grain) – decentní, nesmí rušit text. */
+.forest__grain {
+    position: absolute;
+    inset: 0;
+    opacity: 0.06;
+    mix-blend-mode: soft-light;
+    background-image:
+        radial-gradient(circle at 20% 30%, rgba(255,255,255,0.18) 0 1px, transparent 1px),
+        radial-gradient(circle at 80% 60%, rgba(255,255,255,0.12) 0 1px, transparent 1px);
+    background-size: 120px 120px, 180px 180px;
+}
+
+/* Reduced motion: video vůbec nespouštět, zobrazit klidný fallback obrázek. */
+@media (prefers-reduced-motion: reduce) {
+    .forest__video { display: none; }
+    .forest__fallback { z-index: 0; }
+}
+
+/* ============================ ÚVODNÍ OPONA (#intro) ====================== */
+.intro {
+    position: fixed;
+    inset: 0;
+    z-index: 4000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: var(--color-green-deep);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .85s var(--ease), visibility .85s var(--ease);
+}
+.intro.is-on { opacity: 1; visibility: visible; }
+.intro.is-leaving { opacity: 0; visibility: hidden; }
+
+.intro__inner { position: relative; z-index: 2; color: #fff; padding: 28px; max-width: 760px; }
+.intro__eyebrow {
+    display: inline-flex; align-items: center; gap: 12px; justify-content: center;
+    font-size: .76rem; font-weight: 600; text-transform: uppercase; letter-spacing: .3em;
+    color: var(--color-gold-light); margin: 0 0 22px;
+    opacity: 0;
+}
+.intro__eyebrow::before,
+.intro__eyebrow::after { content: ""; width: 26px; height: 1px; background: linear-gradient(90deg, transparent, var(--color-gold-light)); }
+.intro__eyebrow::after { transform: scaleX(-1); }
+
+.intro__title { overflow: hidden; margin: 0; }
+.intro__title span {
+    display: inline-block;
+    font-family: var(--font-head); font-weight: 600; line-height: 1.02;
+    font-size: clamp(2.8rem, 8vw, 6rem); color: #fff;
+    letter-spacing: .5px; text-shadow: 0 4px 40px rgba(0,0,0,.4);
+    transform: translateY(116%);
+}
+.intro__sub {
+    margin: 18px 0 0; font-size: clamp(1rem, 2vw, 1.25rem);
+    color: rgba(248,241,231,.82); opacity: 0;
+}
+.intro__line { display: block; width: 0; height: 2px; margin: 26px auto 0; background: linear-gradient(90deg, transparent, var(--color-gold-light), transparent); }
+.intro__skip {
+    position: absolute; right: clamp(18px, 4vw, 40px); bottom: clamp(18px, 4vw, 36px); z-index: 3;
+    display: inline-flex; align-items: center; gap: 9px;
+    background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.2); border-radius: 999px;
+    padding: 9px 18px; color: rgba(248,241,231,.82); font-size: .74rem; letter-spacing: .16em; text-transform: uppercase;
+    cursor: pointer; transition: background-color .25s var(--ease), color .25s var(--ease);
+}
+.intro__skip:hover { background: rgba(255,255,255,.14); color: #fff; }
+.intro__skip .icon { width: 16px; height: 16px; }
+
+@media (prefers-reduced-motion: no-preference) {
+    .intro.is-on .intro__eyebrow { animation: gateFade .8s var(--ease) .5s forwards; }
+    .intro.is-on .intro__title span { animation: gateRise 1s var(--ease) .6s forwards; }
+    .intro.is-on .intro__sub { animation: gateFade .9s var(--ease) 1.15s forwards; }
+    .intro.is-on .intro__line { animation: gateLine .9s var(--ease) 1.3s forwards; }
+}
+/* Statický fallback – obsah opony rovnou viditelný (nečeká na animaci). */
+@media (prefers-reduced-motion: reduce) {
+    .intro__eyebrow, .intro__sub { opacity: 1; }
+    .intro__title span { transform: none; }
+    .intro__line { width: 150px; }
+}
+
+/* ============================ REVÍR HERO se scénou ====================== */
+.page-hero--forest { background: var(--color-green-deep); }
+.page-hero--forest > .container { position: relative; z-index: 2; }
+
+/* ===== Sdílené klíčové snímky pro reveal titulků (intro i deer-gate) ===== */
+@keyframes gateFade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes gateRise { to { transform: translateY(0); } }
+@keyframes gateLine { to { width: 150px; } }

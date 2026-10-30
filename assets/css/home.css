@@ -1,0 +1,63 @@
+/* The arrival fills the screen; the journey flows vertically with the page. */
+.page-index main{padding-top:0}
+.home-hero{position:relative;height:100svh;min-height:640px;color:white;overflow:hidden;background:var(--color-green-deep)}
+.home-hero__photo{position:absolute;inset:0;overflow:hidden}
+.home-hero__photo>img,.home-hero__photo>img:first-child{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 52%;transform:scale(1.045);transition:opacity 1.8s ease,transform 8s linear}
+.home-hero__photo>img.is-active{transform:scale(1)}
+.home-hero__shade{position:absolute;inset:0;background:linear-gradient(180deg,#061b1261,transparent 30%,#061b1238),linear-gradient(90deg,#0a201b29,#0a201b29)}
+.home-hero__content{height:100%;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding-top:var(--header-h);padding-bottom:12svh}
+.home-hero h1{color:inherit;font-size:clamp(100px,13.7vw,210px);line-height:.82;font-weight:400;letter-spacing:-.055em;margin:0;text-shadow:0 2px 30px #081a1038}
+.home-hero h1 small{display:block;font:500 10px/1.6 var(--font-body);letter-spacing:.28em;text-transform:uppercase;margin-bottom:30px}
+.home-hero__slogan{font:400 clamp(24px,2.6vw,40px)/1.2 var(--font-head);letter-spacing:-.01em;margin:30px 0 34px;text-shadow:0 2px 15px #081a1055}
+.home-hero__content .kh-button{min-width:190px}
+.home-welcome{position:fixed;inset:0;z-index:3000;display:none;background:var(--color-green-deep);color:white;place-items:center;overflow:hidden}.home-welcome.is-playing{display:grid}.home-welcome video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.home-welcome::after{content:'';position:absolute;inset:0;background:#071d1266}.home-welcome__copy{position:relative;z-index:1;text-align:center;max-width:90vw;animation:welcome-type 1.3s both}.home-welcome__copy p{font-size:12px;letter-spacing:.24em;text-transform:uppercase}.home-welcome__copy strong{color:inherit;display:block;font:400 clamp(58px,9vw,150px)/1.02 var(--font-head);letter-spacing:-.045em}.home-welcome__copy span{display:block;font:italic 400 clamp(26px,3vw,40px) var(--font-head);margin-top:20px}.home-welcome__skip{position:absolute;bottom:32px;right:40px;z-index:2;background:#ffffff0a;color:white;border:1px solid #ffffff70;border-radius:3px;padding:10px 22px;font-size:11px}.home-welcome.is-leaving{pointer-events:none;animation:welcome-leave .9s cubic-bezier(.76,0,.24,1) forwards}
+
+.home-intro{padding:95px 0 100px}.home-intro__grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:6vw;align-items:center}.home-intro__copy{padding:20px 0}.home-intro__copy h2{font-size:clamp(50px,5.3vw,84px);line-height:1.01;letter-spacing:-.04em}.home-intro__copy h2 em{color:var(--color-gold);font-weight:400}.home-intro__copy .kh-lead{max-width:430px;font-size:14px;margin:28px 0}.home-intro__copy .kh-button{margin-top:8px}
+.home-intro__photos{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;align-items:end;padding-bottom:30px}.home-intro__photos figure{margin:0;position:relative;overflow:hidden}.home-intro__view{height:530px}.home-intro__detail{height:350px;transform:translateY(30px)}.home-intro__view img,.home-intro__detail img{object-fit:cover;width:100%;height:100%}
+
+/* Native-flow fallback; JS enhances this into a continuous three-scene passage. */
+.forest-journey{position:relative;background:#0b2018;color:white}
+.forest-journey__stage{position:relative}
+.forest-journey__chapter{position:relative;min-height:92svh;display:flex;align-items:center;isolation:isolate;overflow:hidden}
+.forest-journey__image{position:absolute;inset:0;z-index:-2;overflow:hidden}
+.forest-journey__image img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}
+.forest-journey__image::after{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,#081b15b8 0%,#081b1550 55%,#081b1510),linear-gradient(0deg,#0b201850,transparent 40%)}
+.forest-journey__content{padding-block:75px;}.forest-journey__content h2{color:inherit;font-size:clamp(58px,7.5vw,118px);line-height:.96;letter-spacing:-.04em;max-width:950px;margin:0 0 30px}.forest-journey__content p{max-width:375px;font-size:14px;line-height:1.85;color:#ffffffdf;margin:0 0 28px}.forest-journey__content .kh-button{color:white;border-color:#ffffff90;background:#10291F20}.forest-journey__content .kh-button:hover{background:var(--color-gold);border-color:var(--color-gold);color:#10291f}
+.forest-journey__chapter:nth-child(2) .forest-journey__content{padding-left:10vw}.forest-journey__chapter:nth-child(3) .forest-journey__content{padding-left:4vw}.forest-journey__credit{position:absolute;right:24px;bottom:18px;z-index:2;font-size:9px;color:#ffffffe0}.forest-journey__credit a{text-decoration:underline;text-underline-offset:3px}
+.forest-journey.is-cinematic{height:370svh}.is-cinematic .forest-journey__stage{position:sticky;top:var(--header-h-scrolled);height:calc(100svh - var(--header-h-scrolled));overflow:hidden}
+.is-cinematic .forest-journey__chapter{position:absolute;inset:0;min-height:0;pointer-events:none}.is-cinematic .forest-journey__image{will-change:opacity;contain:paint}.is-cinematic .forest-journey__image img{will-change:transform}.is-cinematic .forest-journey__content{will-change:transform,opacity}.is-cinematic .forest-journey__content .kh-button{pointer-events:auto}.is-cinematic .forest-journey__chapter:not(:first-child) .forest-journey__image{opacity:0}
+.home-dining{display:grid;grid-template-columns:1.2fr 1fr;background:var(--color-bg-main);padding:85px 0;align-items:center;gap:6vw}.home-dining__main{position:relative;height:660px;overflow:hidden}.home-dining__main img{width:100%;height:100%;object-fit:cover}.home-dining__copy{padding:25px 6vw 25px 0}.home-dining__copy>.kh-label{color:var(--color-gold-dark)}.home-dining__copy h2{font-size:clamp(64px,7vw,108px);line-height:.96;margin:25px 0;color:var(--color-text-main)}.home-dining__copy p{font-size:15px;max-width:390px}.home-dining__copy .kh-button{margin-top:20px}.home-dining__signature{display:block;width:75px;height:1px;background:var(--color-gold);margin-top:38px}
+.home-section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:35px;margin-bottom:38px}.home-section-heading .kh-title{margin:0;font-size:clamp(46px,5vw,76px)}.home-moments{padding-block:78px}.home-moments__grid{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:24px;align-items:center}.home-moments__photo{padding:0;border:0;border-radius:0;box-shadow:none;height:325px;aspect-ratio:auto}.home-moments__photo:nth-child(2){height:410px}.home-moments__photo img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s}.home-moments__photo:hover img{transform:scale(1.035)}
+.showcase{position:relative;isolation:isolate;min-height:550px;display:grid;place-items:center;padding:95px 30px;text-align:center;overflow:hidden;background:var(--color-green-deep)}.showcase__img{position:absolute;z-index:-2;inset:-8%;background:url('../../img/highres/hotel-night.jpg') center/cover no-repeat}.showcase::before{content:'';position:absolute;inset:0;z-index:-1;background:#10291fbf}.showcase__inner{max-width:900px}.showcase__label{font-size:11px;letter-spacing:.13em;color:var(--color-gold-light);text-transform:uppercase;margin-bottom:30px}.showcase__quote{font:400 clamp(36px,4.6vw,68px)/1.12 var(--font-head);color:white;letter-spacing:-.025em;margin-bottom:40px}.showcase__quote em{color:var(--color-gold-light)}
+@keyframes welcome-type{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}@keyframes welcome-leave{to{opacity:0;transform:translateY(-5%)}}
+@media(min-width:1800px){.home-intro__view{height:640px}.home-intro__detail{height:420px}.home-dining__main{height:790px}}
+@media(max-width:950px){.home-hero h1{font-size:16vw}.home-intro__grid{gap:4vw}.home-intro__photos{gap:12px;grid-template-columns:1.25fr 1fr}.home-intro__view{height:445px}.home-intro__detail{height:300px}.home-intro__copy h2{font-size:58px}.home-dining__main{height:530px}.home-dining{gap:5vw}.home-dining__copy{padding-right:24px}.home-moments__photo{height:250px}.home-moments__photo:nth-child(2){height:330px}.forest-journey__content h2{font-size:78px}.forest-journey__chapter:nth-child(2) .forest-journey__content{padding-left:7vw}}
+@media(max-width:600px){
+ .home-hero{min-height:600px}.home-hero__content{padding-bottom:12svh}.home-hero h1{font-size:24vw}.home-hero h1 small{font-size:9px;letter-spacing:.22em;margin-bottom:24px}.home-hero__slogan{font-size:27px;margin:25px 0 30px}.home-hero__photo>img{object-position:43% center}.home-welcome__skip{right:20px;bottom:25px}.home-welcome__copy strong{font-size:58px}
+  .home-intro{padding:52px 0 60px}.home-intro__grid{display:block}.home-intro__copy{padding:0 0 32px}.home-intro__copy h2{font-size:54px}.home-intro__copy .kh-lead{font-size:14px;margin:22px 0}.home-intro__photos{grid-template-columns:1.35fr 1fr;padding-bottom:20px}.home-intro__view{height:345px}.home-intro__detail{height:245px;transform:translateY(20px)}
+ .home-dining{display:flex;flex-direction:column;padding:50px 0;gap:0}.home-dining__main{height:360px;width:calc(100% - 36px);margin-inline:auto}.home-dining__copy{padding:35px 24px 10px;width:100%}.home-dining__copy h2{font-size:68px}.home-dining__copy p{font-size:14px}.home-dining__signature{margin-top:28px}.home-section-heading{display:block;margin-bottom:25px}.home-section-heading .kh-title{font-size:47px;margin-bottom:18px}.home-moments{padding-block:78px}.home-moments__grid{grid-template-columns:1fr 1fr;gap:12px}.home-moments__photo{height:230px}.home-moments__photo:nth-child(2){height:260px;grid-column:1/3;grid-row:2}.showcase{min-height:470px;padding:65px 24px}.showcase__quote{font-size:39px}.showcase__label{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){.home-welcome{display:none!important}.forest-journey__image img{transform:none!important}.forest-journey__content{transform:none!important}.home-hero__photo>img{transform:none!important}}
+
+.home-hero__shade{background:linear-gradient(180deg,#061b1270,transparent 32%,#061b1228),linear-gradient(90deg,#0a201b36,#0a201b36)}
+.is-cinematic .forest-journey__credit{pointer-events:auto}
+.home-welcome__skip{border-radius:999px}.home-intro{overflow:clip}.home-hero__content .kh-button{padding-inline:34px;min-height:56px;font-size:12px;box-shadow:0 6px 28px #061b1228}
+@media(max-width:600px){.forest-journey.is-cinematic{height:330svh}.forest-journey__content{padding-block:55px}.forest-journey__content h2{font-size:clamp(45px,12.5vw,70px);margin-bottom:24px}.forest-journey__content p{max-width:310px;font-size:13px}.forest-journey__chapter:nth-child(2) .forest-journey__content,.forest-journey__chapter:nth-child(3) .forest-journey__content{padding-left:0}.forest-journey__image::after{background:linear-gradient(90deg,#081b159a,#081b153d),linear-gradient(0deg,#0b201850,transparent)}.forest-journey__credit{right:18px;bottom:12px;font-size:8px}}
+@media(prefers-reduced-motion:reduce){.forest-journey.is-cinematic{height:auto}.is-cinematic .forest-journey__stage{position:relative;top:auto;height:auto;overflow:visible}.is-cinematic .forest-journey__chapter{position:relative;min-height:85svh;clip-path:none!important}.forest-journey__content{opacity:1!important;transform:none!important}}
+
+/* Forest, charcoal, walnut and limestone give each stop its own atmosphere. */
+.home-intro{background:var(--kh-charcoal);color:var(--kh-ivory)}
+.home-intro__copy .kh-lead{color:#C8CCC6}
+.home-dining{background:var(--kh-walnut);color:var(--kh-ivory)}
+.home-dining__copy h2{color:var(--kh-ivory)}
+.home-dining__copy p{color:#ECE3D7}
+.home-dining__copy>.kh-label{color:#E9D2AA}
+.home-dining__copy .kh-button{background:var(--kh-ivory);border-color:var(--kh-ivory);color:#3B3029}
+.home-dining__copy .kh-button:hover{background:var(--color-gold-light);border-color:var(--color-gold-light)}
+.home-moments{background:var(--kh-stone);color:var(--kh-charcoal)}
+.home-moments .kh-title{color:var(--kh-charcoal)}
+.home-moments .kh-link:hover{color:#71512E}
+.forest-journey__content .kh-button{backdrop-filter:none;-webkit-backdrop-filter:none;background:#17221D40}
+.is-cinematic .forest-journey__chapter{contain:layout style}
+.is-cinematic .forest-journey__chapter:not(:first-child) .forest-journey__content{opacity:0}
+@media(max-width:600px){.home-moments{padding-block:52px}}

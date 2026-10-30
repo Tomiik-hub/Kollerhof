@@ -1,0 +1,26 @@
+DEER VIDEO SOURCE / LICENSE RECORD
+
+Local source: assets/video/deer-source.mp4
+Title: Deer in Forest
+Creator: Nicky Pe
+Source page: https://www.pexels.com/video/deer-in-forest-14009472/
+Official download: https://www.pexels.com/download/video/14009472/
+Resolved official media URL: https://videos.pexels.com/video-files/14009472/14009472-uhd_3840_2160_30fps.mp4
+License: Pexels License
+License URL: https://www.pexels.com/license/
+
+License checked on the official Pexels page during this task. It permits free
+website/commercial use, editing and resizing; attribution is optional. Do not
+resell the unaltered source or claim creator endorsement. No visible watermark.
+Suggested optional credit: Video by Nicky Pe / Pexels.
+
+Verified media: H.264 MP4, 3840 x 2160, 29.97 fps, 14.12 seconds, 31,291,081 bytes.
+The original has an AAC stereo audio track. Remove audio for background export.
+SHA256: E30C1A8AAF9F02046313C5AEE26499D32792A17F229D3BC51E8A7DB9F7A08778
+
+Visual review: A real antlered deer stands in grass in front of mixed autumn
+woodland with conifers, with the animal slightly right of frame centre.
+A 1280 x 720 review frame at 3 seconds is saved as deer-preview.jpg.
+Suitable for a darkened menu background with navigation on the left.
+Exact filming location is not documented on the asset page. Treat as atmospheric
+stock footage; do not label it as footage of the hotel's own land or Sumava.

@@ -1,0 +1,398 @@
+/* ============================ 22. LANDING PORTAL =============== */
+/* Editorial split: vlevo sticky identita, vpravo scrollující "kapitoly" domu. */
+.portal { display: grid; grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr); align-items: start; }
+
+.portal__aside {
+    position: sticky; top: 0;
+    height: 100vh; min-height: 640px;
+    display: flex; flex-direction: column; justify-content: center;
+    padding: calc(var(--header-h) + 44px) clamp(28px, 4vw, 68px) 52px;
+    background:
+        radial-gradient(120% 90% at 12% 8%, rgba(47,107,77,.38), transparent 55%),
+        linear-gradient(165deg, var(--color-green-dark), var(--color-green-deep));
+    color: var(--color-text-light);
+    overflow: hidden;
+}
+.portal__aside::after {
+    content: ""; position: absolute; top: 0; right: 0; bottom: 0; width: 1px;
+    background: linear-gradient(180deg, transparent, rgba(210,170,92,.45), transparent);
+}
+.portal__inner { max-width: 470px; position: relative; z-index: 1; }
+.portal__brand { display: inline-flex; align-items: center; gap: 12px; margin-bottom: 36px; color: var(--color-text-light); }
+.portal__brand .logo__mark { width: 30px; height: 30px; color: var(--color-gold-light); }
+.portal__brand span { font-family: var(--font-head); font-size: 1.5rem; font-weight: 700; letter-spacing: .4px; }
+.portal__eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: .76rem; font-weight: 600; text-transform: uppercase; letter-spacing: .2em;
+    color: var(--color-gold-light); margin: 0 0 18px;
+}
+.portal__eyebrow::before { content: ""; width: 30px; height: 1.5px; background: linear-gradient(90deg, var(--color-gold-light), rgba(210,170,92,0)); }
+.portal__title { font-size: clamp(2.5rem, 4.4vw, 4rem); color: #fff; line-height: 1.05; margin: 0 0 22px; }
+.portal__lead { font-size: 1.12rem; color: rgba(248,241,231,.85); margin: 0 0 32px; max-width: 430px; }
+.portal__cta { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 34px; }
+.portal__meta { display: flex; flex-direction: column; gap: 8px; font-size: .92rem; color: rgba(248,241,231,.72); }
+.portal__meta li { display: flex; align-items: center; gap: 10px; }
+.portal__meta .icon { width: 17px; height: 17px; color: var(--color-gold-light); }
+.portal__meta a { color: rgba(248,241,231,.72); }
+.portal__meta a:hover { color: #fff; }
+.portal__cue { margin-top: 32px; display: inline-flex; align-items: center; gap: 10px; font-size: .72rem; letter-spacing: .22em; text-transform: uppercase; color: var(--color-gold-light); }
+.portal__cue .icon { width: 18px; height: 18px; animation: cueNudge 1.8s var(--ease) infinite; }
+@keyframes cueNudge { 0%,100% { transform: translateY(0); } 50% { transform: translateY(4px); } }
+
+.portal__main { padding: clamp(44px, 7vh, 112px) clamp(24px, 4vw, 72px) 100px; }
+.portal__main-head { margin-bottom: clamp(26px, 4vh, 44px); }
+.portal__main-head .eyebrow { color: var(--color-gold-dark); }
+.portal__main-head h2 { font-size: clamp(1.7rem, 2.6vw, 2.3rem); margin: 0; }
+
+.chapters { display: flex; flex-direction: column; gap: clamp(26px, 4vh, 50px); }
+.chapter {
+    position: relative; display: block;
+    background: var(--color-bg-card);
+    border: 1px solid var(--color-border-light);
+    border-radius: var(--radius-large);
+    overflow: hidden;
+    box-shadow: var(--shadow-soft);
+    color: var(--color-text-main);
+    transition: transform .4s var(--ease), box-shadow .4s var(--ease), border-color .4s var(--ease);
+}
+.chapter:hover { transform: translateY(-6px); box-shadow: var(--shadow-card); border-color: var(--color-border-gold); }
+.chapter__media { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: var(--color-green-soft); }
+.chapter__media img { width: 100%; height: 100%; object-fit: cover; transition: transform .7s var(--ease); }
+.chapter:hover .chapter__media img { transform: scale(1.06); }
+.chapter__media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(16,41,31,.36) 0%, transparent 38%); }
+.chapter__num {
+    position: absolute; top: 16px; left: 22px; z-index: 1;
+    font-family: var(--font-head); font-size: 1.5rem; font-weight: 700; color: #fff;
+    letter-spacing: .06em; text-shadow: 0 2px 16px rgba(0,0,0,.45);
+}
+.chapter__body { padding: 26px 30px 30px; display: flex; flex-direction: column; gap: 8px; }
+.chapter__title { font-size: clamp(1.65rem, 2.3vw, 2.15rem); margin: 0; color: var(--color-green-dark); transition: color .3s var(--ease); }
+.chapter:hover .chapter__title { color: var(--color-green-main); }
+.chapter__text { color: var(--color-text-muted); margin: 0; }
+.chapter__go { margin-top: 6px; display: inline-flex; align-items: center; gap: 8px; font-weight: 600; color: var(--color-wood); }
+.chapter__go .icon { width: 18px; height: 18px; transition: transform .25s var(--ease); }
+.chapter:hover .chapter__go { color: var(--color-brown); }
+.chapter:hover .chapter__go .icon { transform: translateX(5px); }
+
+/* Intro levého panelu řídí GSAP (animations.js). Bez JS / při reduced-motion
+   je obsah rovnou viditelný – proto zde žádné skrývání opacitou. */
+
+@media (max-width: 1100px) {
+    .portal { grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); }
+}
+@media (max-width: 900px) {
+    .portal { grid-template-columns: minmax(0, 1fr); }
+    .portal__aside, .portal__main { min-width: 0; }
+    .portal__aside { position: static; height: auto; min-height: auto; padding: calc(var(--header-h) + 56px) clamp(20px,6vw,40px) 60px; }
+    .portal__inner { max-width: 560px; }
+    .portal__brand { display: none; } /* logo už je v hlavičce – neopakovat */
+    .portal__cue { display: none; }
+    .portal__main { padding: 56px clamp(20px,6vw,40px) 80px; }
+}
+@media (max-width: 560px) {
+    .portal__cta { flex-direction: column; align-items: stretch; }
+    .portal__cta .btn { width: 100%; }
+    .chapter__body { padding: 22px 22px 26px; }
+}
+
+/* ============================ 23. STAGE HERO + NAVMENU (faern styl) ===== */
+
+/* --- Tlačítko Menu v hlavičce --- */
+.menu-toggle {
+    display: inline-flex; align-items: center; gap: 11px;
+    background: transparent; border: 0; padding: 8px 2px;
+    color: var(--color-text-light); font-family: var(--font-body); cursor: pointer;
+}
+.menu-toggle__label { font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .18em; }
+.menu-toggle__bars { position: relative; width: 28px; height: 14px; flex: none; }
+.menu-toggle__bars i {
+    position: absolute; left: 0; right: 0; height: 1.6px; background: currentColor; border-radius: 2px;
+    transition: transform .38s var(--ease), opacity .25s var(--ease), width .38s var(--ease);
+}
+.menu-toggle__bars i:nth-child(1) { top: 0; }
+.menu-toggle__bars i:nth-child(2) { top: 6px; width: 70%; }
+.menu-toggle__bars i:nth-child(3) { top: 12px; }
+.menu-toggle:hover .menu-toggle__bars i:nth-child(2) { width: 100%; }
+.menu-toggle[aria-expanded="true"] .menu-toggle__bars i:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.menu-toggle[aria-expanded="true"] .menu-toggle__bars i:nth-child(2) { opacity: 0; }
+.menu-toggle[aria-expanded="true"] .menu-toggle__bars i:nth-child(3) { transform: translateY(-6px) rotate(-45deg); width: 100%; }
+
+/* --- Celoobrazovkové menu --- */
+/* Neprůhledné pozadí – stránka pod menu nikdy neprosvítá. */
+.navmenu { position: fixed; inset: 0; z-index: var(--z-menu); visibility: hidden; pointer-events: none; background: var(--color-green-deep); }
+/* Atmosférická fotka lesa do pozadí menu – jemná, s pomalým ken-burns při otevření. */
+.navmenu__bg {
+    position: absolute; inset: 0; z-index: 0; pointer-events: none;
+    background: url("../img/les.jpg") center / cover no-repeat;
+    opacity: 0; transform: scale(1.1);
+    transition: opacity 1s var(--ease), transform 9s linear;
+}
+.navmenu.is-open .navmenu__bg { opacity: .22; transform: scale(1); }
+
+/* Dva měkké světelné gradienty (zelený + zlatý), pomalu plující – život v pozadí. */
+.navmenu__glow { position: absolute; z-index: 0; border-radius: 50%; filter: blur(80px); pointer-events: none; opacity: 0; transition: opacity 1.2s var(--ease); }
+.navmenu.is-open .navmenu__glow { opacity: 1; }
+.navmenu__glow--1 { width: 60vw; height: 60vw; left: 52%; top: -16%; background: radial-gradient(circle, rgba(47,107,77,.45), transparent 66%); }
+.navmenu__glow--2 { width: 46vw; height: 46vw; left: -12%; bottom: -18%; background: radial-gradient(circle, rgba(182,138,58,.20), transparent 70%); }
+@media (prefers-reduced-motion: no-preference) {
+    .navmenu.is-open .navmenu__glow--1 { animation: navGlowA 30s ease-in-out infinite alternate; }
+    .navmenu.is-open .navmenu__glow--2 { animation: navGlowB 36s ease-in-out infinite alternate; }
+}
+@keyframes navGlowA { 0% { transform: translate(0, 0); } 100% { transform: translate(-9%, 7%); } }
+@keyframes navGlowB { 0% { transform: translate(0, 0); } 100% { transform: translate(8%, -6%); } }
+
+/* Tmavě zelený scrim NAD fotkou – drží čitelnost, ale nechá fotku prosvítat. */
+.navmenu__scrim {
+    position: absolute; inset: 0; z-index: 0; opacity: 0; transition: opacity .5s var(--ease);
+    background:
+        radial-gradient(120% 80% at 78% 0%, rgba(47,107,77,.18), transparent 60%),
+        linear-gradient(180deg, rgba(16,41,31,.62), rgba(7,20,14,.80));
+}
+.navmenu__inner { z-index: 1; }
+
+.navmenu__inner { position: absolute; inset: 0; overflow-y: auto; opacity: 0; transform: translateY(18px); transition: opacity .5s var(--ease), transform .6s var(--ease); }
+.navmenu__grid {
+    min-height: 100%;
+    display: flex; flex-direction: column; justify-content: center; gap: 40px;
+    padding: calc(var(--header-h) + 32px) 0 48px;
+}
+
+.navmenu.is-open { visibility: visible; pointer-events: auto; }
+.navmenu.is-open .navmenu__scrim { opacity: 1; }
+.navmenu.is-open .navmenu__inner { opacity: 1; transform: none; }
+
+/* Zlatá linka, která se při otevření „nakreslí" */
+.navmenu__rule { display: block; height: 1px; margin: 6px 0 4px; background: linear-gradient(90deg, var(--color-gold-light), rgba(210,170,92,.15)); transform: scaleX(0); transform-origin: left; transition: transform .7s var(--ease) .15s; }
+.navmenu.is-open .navmenu__rule { transform: scaleX(1); }
+
+.navmenu__head { display: flex; align-items: center; justify-content: space-between; gap: 16px; color: var(--color-text-light); }
+.navmenu__eyebrow {
+    display: inline-flex; align-items: center; gap: 10px; margin: 0;
+    font-size: .76rem; font-weight: 600; text-transform: uppercase; letter-spacing: .2em; color: var(--color-gold-light);
+}
+.navmenu__eyebrow .icon { width: 18px; height: 18px; }
+.navmenu__close {
+    display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px;
+    background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.22); border-radius: 50%; color: #fff;
+    transition: background-color .2s var(--ease), transform .3s var(--ease);
+}
+.navmenu__close:hover { background: rgba(255,255,255,.16); transform: rotate(90deg); }
+
+.navmenu__list { display: flex; flex-direction: column; }
+.navmenu__item { border-top: 1px solid rgba(255,255,255,.1); }
+.navmenu__item:last-child { border-bottom: 1px solid rgba(255,255,255,.1); }
+.navmenu__link {
+    display: flex; align-items: center; gap: 22px;
+    padding: clamp(10px, 1.6vh, 20px) 4px;
+    color: rgba(248,241,231,.62);
+    opacity: 0; transform: translateY(34px);
+    transition: color .3s var(--ease), opacity .6s var(--ease), transform .6s var(--ease), padding-left .35s var(--ease);
+}
+.navmenu.is-open .navmenu__link { opacity: 1; transform: none; }
+.navmenu__label { font-family: var(--font-head); font-size: clamp(2rem, 5vw, 4.2rem); font-weight: 600; line-height: 1.05; }
+.navmenu__arrow { width: 26px; height: 26px; margin-left: auto; color: var(--color-gold-light); opacity: 0; transform: translateX(-14px); transition: opacity .3s var(--ease), transform .3s var(--ease); }
+.navmenu__link:hover, .navmenu__link:focus-visible, .navmenu__link.is-active { color: #fff; }
+.navmenu__link:hover { padding-left: 16px; }
+.navmenu__link:hover .navmenu__arrow, .navmenu__link.is-active .navmenu__arrow { opacity: 1; transform: none; }
+
+/* stagger otevreni odkazu */
+.navmenu.is-open .navmenu__item:nth-child(1) .navmenu__link { transition-delay: .18s, .18s, .18s, 0s; }
+.navmenu.is-open .navmenu__item:nth-child(2) .navmenu__link { transition-delay: .25s, .25s, .25s, 0s; }
+.navmenu.is-open .navmenu__item:nth-child(3) .navmenu__link { transition-delay: .32s, .32s, .32s, 0s; }
+.navmenu.is-open .navmenu__item:nth-child(4) .navmenu__link { transition-delay: .39s, .39s, .39s, 0s; }
+.navmenu.is-open .navmenu__item:nth-child(5) .navmenu__link { transition-delay: .46s, .46s, .46s, 0s; }
+.navmenu.is-open .navmenu__item:nth-child(6) .navmenu__link { transition-delay: .53s, .53s, .53s, 0s; }
+.navmenu.is-open .navmenu__item:nth-child(7) .navmenu__link { transition-delay: .60s, .60s, .60s, 0s; }
+.navmenu.is-open .navmenu__item:nth-child(8) .navmenu__link { transition-delay: .67s, .67s, .67s, 0s; }
+
+.navmenu__foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
+.navmenu__actions { display: flex; flex-wrap: wrap; gap: 14px; }
+.navmenu__contact { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.navmenu__contact li { display: inline-flex; align-items: center; gap: 9px; font-size: .9rem; color: rgba(248,241,231,.72); }
+.navmenu__contact .icon { width: 17px; height: 17px; color: var(--color-gold-light); }
+.navmenu__contact a { color: rgba(248,241,231,.72); }
+.navmenu__contact a:hover { color: #fff; }
+
+/* --- Fullscreen hero (stage) s Ken Burns panem --- */
+.stage {
+    position: relative; height: 100svh; min-height: 600px;
+    display: flex; align-items: flex-end;
+    overflow: hidden; color: #fff; background: var(--color-green-deep);
+}
+.stage__slides { position: absolute; inset: 0; z-index: 0; }
+.stage__slide {
+    position: absolute; inset: 0;
+    background-size: cover; background-position: center;
+    opacity: 0; will-change: transform, opacity; transform: scale(1.06);
+}
+.stage__slide--1 { background-image: url("../../img/fotky/noc_lampa.jpg"); opacity: 1; }
+.stage__slide--2 { background-image: url("../../img/fotky/vyhled.jpg"); }
+.stage__slide--3 { background-image: url("../../img/fotky/zimapredek.jpg"); }
+.stage__overlay {
+    position: absolute; inset: 0; z-index: 1;
+    background:
+        linear-gradient(90deg, rgba(16,41,31,.72), rgba(16,41,31,.30) 55%, rgba(16,41,31,.10)),
+        linear-gradient(180deg, rgba(16,41,31,.30), transparent 30%, rgba(16,41,31,.82));
+}
+.stage__inner { position: relative; z-index: 2; width: 100%; padding-bottom: clamp(56px, 12vh, 130px); }
+.stage__content { max-width: 760px; }
+.stage__eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: .8rem; font-weight: 600; text-transform: uppercase; letter-spacing: .2em; color: var(--color-gold-light); margin: 0 0 20px;
+}
+.stage__eyebrow::before { content: ""; width: 34px; height: 1.5px; background: linear-gradient(90deg, var(--color-gold-light), rgba(210,170,92,0)); }
+.stage__title { font-size: clamp(2.7rem, 7vw, 5.6rem); line-height: 1.02; color: #fff; margin: 0 0 22px; text-shadow: 0 2px 40px rgba(0,0,0,.35); }
+/* Editoriální kontrast: druhý řádek pravou kurzívou Cormorantu, mosazný nádech. */
+.stage__title em {
+    font-style: italic; font-weight: 500;
+    color: var(--color-gold-light);
+}
+.stage__lead { font-size: clamp(1.06rem, 2vw, 1.35rem); color: rgba(248,241,231,.92); max-width: 540px; margin: 0 0 34px; }
+.stage__cta { display: flex; flex-wrap: wrap; gap: 14px; }
+
+/* Prémiový mosazný rám hera (echo zlatých rámečků na fotkách hotelu). */
+.stage__frame {
+    position: absolute; z-index: 2; pointer-events: none;
+    inset: clamp(14px, 2.2vw, 30px);
+    border: 1px solid rgba(210,170,92,.26);
+}
+.stage__frame::before,
+.stage__frame::after {
+    content: ""; position: absolute; width: 16px; height: 16px;
+    border: 1px solid var(--color-gold-light); opacity: .8;
+}
+.stage__frame::before { top: -1px; left: -1px; border-right: 0; border-bottom: 0; }
+.stage__frame::after  { bottom: -1px; right: -1px; border-left: 0; border-top: 0; }
+
+/* Sezónní index hera (signature) – tři fotky = soumrak / léto / zima. */
+.stage__index {
+    position: absolute; z-index: 2; right: clamp(20px, 4vw, 52px);
+    bottom: clamp(40px, 11vh, 120px);
+    display: flex; flex-direction: column; gap: 12px; align-items: flex-end;
+    text-align: right;
+}
+.stage__index-item {
+    display: inline-flex; align-items: baseline; gap: 12px;
+    color: rgba(248,241,231,.92); opacity: .34;
+    transition: opacity .5s var(--ease);
+}
+.stage__index-num {
+    font-family: var(--font-body); font-size: .68rem; font-weight: 600;
+    letter-spacing: .18em; color: var(--color-gold-light);
+}
+.stage__index-label {
+    font-family: var(--font-head); font-style: italic; font-size: 1.34rem;
+    line-height: 1; color: #fff;
+}
+@media (prefers-reduced-motion: no-preference) {
+    /* Zvýraznění aktivní sezóny v rytmu slideshow (27 s, shodně s kb1/2/3). */
+    .stage__index-item.is-1 { animation: stageIdx1 27s ease-in-out infinite; }
+    .stage__index-item.is-2 { animation: stageIdx2 27s ease-in-out infinite; }
+    .stage__index-item.is-3 { animation: stageIdx3 27s ease-in-out infinite; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .stage__index-item { opacity: .6; }
+}
+@keyframes stageIdx1 { 0%,28%{opacity:1} 34%,94%{opacity:.34} 100%{opacity:1} }
+@keyframes stageIdx2 { 0%,28%{opacity:.34} 34%,61%{opacity:1} 67%,100%{opacity:.34} }
+@keyframes stageIdx3 { 0%,61%{opacity:.34} 67%,94%{opacity:1} 100%{opacity:.34} }
+
+.stage__scroll {
+    position: absolute; left: 50%; bottom: 26px; z-index: 2; transform: translateX(-50%);
+    display: inline-flex; flex-direction: column; align-items: center; gap: 8px;
+    color: rgba(248,241,231,.7); font-size: .68rem; letter-spacing: .24em; text-transform: uppercase;
+}
+.stage__scroll-line { width: 1px; height: 46px; background: rgba(255,255,255,.18); overflow: hidden; }
+.stage__scroll-line::after { content: ""; display: block; width: 1px; height: 46px; background: var(--color-gold-light); animation: scrollDrop 2.1s var(--ease) infinite; }
+@keyframes scrollDrop { 0% { transform: translateY(-100%); } 60%, 100% { transform: translateY(100%); } }
+
+/* Ken Burns + crossfade (jen pokud uzivatel nevypnul pohyb) */
+@media (prefers-reduced-motion: no-preference) {
+    .stage__slide--1 { animation: kb1 27s ease-in-out infinite; }
+    .stage__slide--2 { animation: kb2 27s ease-in-out infinite; }
+    .stage__slide--3 { animation: kb3 27s ease-in-out infinite; }
+}
+@keyframes kb1 {
+    0% { opacity: 1; transform: scale(1.06) translate(0, 0); }
+    28% { opacity: 1; transform: scale(1.14) translate(-2.5%, -1.5%); }
+    33%, 94% { opacity: 0; }
+    100% { opacity: 1; transform: scale(1.06) translate(0, 0); }
+}
+@keyframes kb2 {
+    0%, 28% { opacity: 0; transform: scale(1.14) translate(2%, 1%); }
+    33% { opacity: 1; }
+    61% { opacity: 1; transform: scale(1.06) translate(-2%, 1.5%); }
+    66%, 100% { opacity: 0; }
+}
+@keyframes kb3 {
+    0%, 61% { opacity: 0; transform: scale(1.06) translate(0, -2%); }
+    66% { opacity: 1; }
+    94% { opacity: 1; transform: scale(1.14) translate(2.5%, 0); }
+    100% { opacity: 0; }
+}
+
+@media (max-width: 768px) {
+    .navmenu__grid { gap: 28px; }
+    .navmenu__link { gap: 16px; }
+    .navmenu__foot { gap: 18px; }
+    .menu-toggle__label { display: none; }
+}
+@media (max-width: 680px) {
+    .stage__index { display: none; }
+}
+@media (max-width: 560px) {
+    .stage__cta { flex-direction: column; align-items: stretch; }
+    .stage__cta .btn { width: 100%; }
+    .navmenu__contact { gap: 6px 16px; }
+    .stage__frame { inset: 12px; }
+}
+
+/* ===== Plynulý přechod na Revír – atmosférický (fotka lesa + titulek) ===== */
+.deer-gate {
+    position: fixed; inset: 0; z-index: 3000;
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    background: var(--color-green-deep);
+    opacity: 0; visibility: hidden;
+    transition: opacity .6s var(--ease), visibility .6s var(--ease);
+}
+.deer-gate.is-active { opacity: 1; visibility: visible; }
+.deer-gate__bg {
+    position: absolute; inset: 0;
+    background: url("../img/les.jpg") center / cover no-repeat;
+    transform: scale(1.18);
+}
+.deer-gate__bg::after {
+    content: ""; position: absolute; inset: 0;
+    background:
+        radial-gradient(120% 90% at 50% 35%, rgba(16,41,31,.55), rgba(16,41,31,.86) 70%),
+        linear-gradient(180deg, rgba(16,41,31,.55), rgba(16,41,31,.82));
+}
+.deer-gate.is-active .deer-gate__bg { transform: scale(1); transition: transform 2s var(--ease); }
+.deer-gate__inner { position: relative; z-index: 1; color: var(--color-gold-light); padding: 24px; }
+.deer-gate__eyebrow {
+    font-size: .78rem; font-weight: 600; text-transform: uppercase; letter-spacing: .26em;
+    color: var(--color-gold-light); margin: 0 0 16px; opacity: 0;
+}
+/* Titulek se odkryje maskou zdola (prémiový reveal, žádné kreslení) */
+.deer-gate__title { overflow: hidden; margin: 0; }
+.deer-gate__title span {
+    display: inline-block;
+    font-family: var(--font-head); font-size: clamp(2.6rem, 7vw, 4.6rem); font-weight: 600;
+    color: #fff; transform: translateY(115%);
+}
+.deer-gate__line { display: block; width: 0; height: 2px; margin: 22px auto 0; background: linear-gradient(90deg, transparent, var(--color-gold-light), transparent); }
+.deer-gate.is-active .deer-gate__eyebrow { animation: gateFade .7s var(--ease) .35s forwards; }
+.deer-gate.is-active .deer-gate__title span { animation: gateRise .9s var(--ease) .45s forwards; }
+.deer-gate.is-active .deer-gate__line { animation: gateLine .8s var(--ease) .8s forwards; }
+@keyframes gateFade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes gateRise { to { transform: translateY(0); } }
+@keyframes gateLine { to { width: 150px; } }
+
+
+/* Plynulé odkrytí stránky (navazuje na přechod z menu – žádný ostrý střih). */
+.page-enter { position: fixed; inset: 0; z-index: 2500; background: var(--color-green-deep); pointer-events: none; opacity: 0; }
+@media (prefers-reduced-motion: no-preference) {
+    .page-enter { animation: pageEnterOut .9s var(--ease) forwards; }
+}
+@keyframes pageEnterOut { 0% { opacity: 1; } 100% { opacity: 0; } }
+
